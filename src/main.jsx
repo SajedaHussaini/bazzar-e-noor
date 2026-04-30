@@ -6,9 +6,10 @@ import { Provider } from 'react-redux'
 import { store } from './app/store.js'
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+  //StrictMode show or render the state twice. so if you want to don't show it twice remove this.
+  // <StrictMode>
     <Provider store={store}>
     <App />
     </Provider>
-  </StrictMode>,
+  // </StrictMode>,
 )
