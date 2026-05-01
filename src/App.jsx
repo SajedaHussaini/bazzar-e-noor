@@ -1,3 +1,5 @@
+//week8 day3: Bazaar-e-Noor
+
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { fetchProducts } from "./features/products/productsSlice";
